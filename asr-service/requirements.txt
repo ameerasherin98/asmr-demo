@@ -1,0 +1,5 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+faster-whisper==0.5.5
+numpy==1.25.0
+soundfile==0.12.1
